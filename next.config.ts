@@ -1,6 +1,4 @@
-// next.config.ts
 import type { NextConfig } from "next";
-import withPWA from "next-pwa";
 
 const nextConfig: NextConfig = {
   images: {
@@ -9,21 +7,25 @@ const nextConfig: NextConfig = {
         protocol: "https",
         hostname: "images.unsplash.com",
       },
+     {
+        protocol: "https",
+        hostname: "cdn-icons-png.flaticon.com", // Add Flaticon domain
+      },
+      {
+        protocol: "https",
+        hostname: "**.flaticon.com", // Wildcard for all Flaticon subdomains
+      },
     ],
   },
   reactStrictMode: true,
-  // These options are now default in Next.js 15 and can be removed
-  // swcMinify: true,
-  // optimizeFonts: true,
 };
 
 // Use require to avoid type conflicts with next-pwa
-const pwaConfig = withPWA({
-  dest: "public",
+const withPWA = require('next-pwa')({
+  dest: 'public',
   register: true,
   skipWaiting: true,
-  disable: process.env.NODE_ENV === "development",
+  disable: process.env.NODE_ENV === 'development',
 });
 
-// export default nextConfig
-export default pwaConfig
+export default withPWA(nextConfig);

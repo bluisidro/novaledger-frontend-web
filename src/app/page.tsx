@@ -14,8 +14,9 @@ export default function Home() {
      <main className="bg-gray-100 dark:bg-gray-900">
       <RequestConsultation />
       <Header/>
-
+      <Hero/>
       <Services />
+      <About />
       <Contact />
       <Footer />
     </main>

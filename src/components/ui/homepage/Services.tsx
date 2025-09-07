@@ -1,21 +1,35 @@
 import Image from "next/image";
-import financial from "../../../../public/financial.png";
-import tax from "../../../../public/taxprep.png";
-import book from "../../../../public/bookkeeping.png";
+
 export default function Services() {
   const services = [
     {
-      icon: <Image src={tax} alt="Bookkeeping" className="w-16 h-16 mb-4" />,
+      icon: <Image 
+              src="https://cdn-icons-png.flaticon.com/512/4365/4365206.png" 
+              alt="Expense Tracking" 
+              width={64} 
+              height={64} 
+              className="w-16 h-16 mb-4"/>,
+
       title: "Tax Preparation",
       desc: "Accurate and stress-free tax filing for individuals and businesses.",
     },
     {
-      icon: <Image src={book} alt="Bookkeeping" className="w-16 h-16 mb-4" />,
+      icon: <Image 
+              src="https://cdn-icons-png.flaticon.com/512/6341/6341836.png" 
+              alt="Bookkeeping" 
+              width={64} 
+              height={64} 
+              className="w-16 h-16 mb-4"/>,
       title: "Bookkeeping",
       desc: "Stay on top of your finances with our reliable bookkeeping services.",
     },
     {
-      icon: <Image src={financial} alt="Bookkeeping" className="w-16 h-16 mb-4" />,
+      icon: <Image 
+              src="https://cdn-icons-png.flaticon.com/512/4496/4496632.png" 
+              alt="Taxation Services" 
+              width={64} 
+              height={64} 
+              className="w-16 h-16 mb-4 mx-auto" />,
       title: "Financial Advisory",
       desc: "Expert guidance to help you make informed business decisions.",
     },
