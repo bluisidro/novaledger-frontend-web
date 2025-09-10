@@ -15,6 +15,10 @@ const nextConfig: NextConfig = {
         protocol: "https",
         hostname: "**.flaticon.com", // Wildcard for all Flaticon subdomains
       },
+      {
+        protocol: "https",
+        hostname: "**.freepik.com", // Wildcard for Freepik subdomains
+      },
     ],
   },
   reactStrictMode: true,
