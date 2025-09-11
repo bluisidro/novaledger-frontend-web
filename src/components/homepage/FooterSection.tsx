@@ -23,7 +23,7 @@ export default function Footer() {
               </a>
             </div>
           </div>
-          <div>
+          <div className='pl-20'>
             <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
             <ul className="space-y-2">
               <li>
@@ -50,7 +50,7 @@ export default function Footer() {
           </div>
           <div>
             <h4 className="text-lg font-semibold mb-4">Services</h4>
-            <ul className="space-y-2">
+            <ul className="space-y-2 className='pl-20">
               <li>
                 <a href="#" className="text-gray-300 hover:text-white">
                   Tax Preparation
