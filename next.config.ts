@@ -7,8 +7,25 @@ const nextConfig: NextConfig = {
         protocol: "https",
         hostname: "images.unsplash.com",
       },
+     {
+        protocol: "https",
+        hostname: "cdn-icons-png.flaticon.com", // Add Flaticon domain
+      },
+      {
+        protocol: "https",
+        hostname: "**.flaticon.com", // Wildcard for all Flaticon subdomains
+      },
     ],
   },
+  reactStrictMode: true,
 };
 
-export default nextConfig;
+// Use require to avoid type conflicts with next-pwa
+const withPWA = require('next-pwa')({
+  dest: 'public',
+  register: true,
+  skipWaiting: true,
+  disable: process.env.NODE_ENV === 'development',
+});
+
+export default withPWA(nextConfig);
