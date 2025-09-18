@@ -4,7 +4,7 @@ export default function About() {
   return (
     <section
       id="about"
-      className="py-20 bg-gradient-to-t from-gray-300 to-green-100 overflow-hidden"
+      className="py-20 bg-gradient-to-b from-blue-50 to-green-100 overflow-hidden"
     >
       <div className="container mx-auto px-4">
         {/* Company Overview Section */}
