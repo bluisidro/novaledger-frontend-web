@@ -38,7 +38,7 @@ export default function ServiceCards() {
   ];
 
   return (
-    <section id="services" className="py-20 relative bg-gradient-to-t from-gray-300 to-green-100 overflow-hidden">
+    <section id="services" className="py-20 relative bg-gradient-to-b from-white to-green-100 overflow-hidden">
       <div className="mx-auto max-w-7xl px-6">
         <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-4 text-center">
           Our Services

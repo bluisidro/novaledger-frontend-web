@@ -2,7 +2,7 @@ import React from 'react'
 import { Send, Phone, Mail, MapPin } from 'lucide-react'
 export default function Contact() {
   return (
-    <section className="py-20 bg-gradient-to-t from-gray-200 to-blue-50 md:py-24 w-full">
+    <section id="contact" className="py-20 bg-gradient-to-t from-gray-200 to-blue-50 md:py-24 w-full">
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold text-gray-900 md:text-4xl">

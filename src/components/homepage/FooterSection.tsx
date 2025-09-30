@@ -23,8 +23,8 @@ export default function Footer() {
               </a>
             </div>
           </div>
-          <div className='pl-20'>
-            <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
+          <div className='pl-20 hidden lg:block'>
+            <h4 className="text-lg font-semibold ld-4">Quick Links</h4>
             <ul className="space-y-2">
               <li>
                 <a href="#" className="text-gray-300 hover:text-white">
@@ -48,7 +48,7 @@ export default function Footer() {
               </li>
             </ul>
           </div>
-          <div>
+          <div className='hidden lg:block'>
             <h4 className="text-lg font-semibold mb-4">Services</h4>
             <ul className="space-y-2 className='pl-20">
               <li>
