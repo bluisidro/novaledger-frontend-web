@@ -4,7 +4,7 @@ export default function About() {
   return (
     <section
       id="about"
-      className="py-20 bg-gradient-to-b from-blue-50 to-green-100 overflow-hidden"
+      className="py-20 bg-gray-200 overflow-hidden"
     >
       <div className="container mx-auto px-4">
         {/* Company Overview Section */}
@@ -26,7 +26,7 @@ export default function About() {
           </div>
           <div className="lg:w-1/2 mt-10 lg:mt-0">
             <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-              About NovaLedger
+              About <span className='text-teal-600'>NovaLedger</span>
             </h1>
             <p className="text-gray-600 text-lg mb-8 leading-relaxed">
               At NovaLedger, we believe accounting should be clear, accessible,
@@ -37,7 +37,7 @@ export default function About() {
             <div className="space-y-4">
               <div className="flex items-start">
                 <CheckCircle
-                  className="text-blue-600 mr-3 mt-1 flex-shrink-0"
+                  className="text-blue-green mr-3 mt-1 text-green-600 flex-shrink-0"
                   size={20}
                 />
                 <div>
@@ -52,7 +52,7 @@ export default function About() {
               </div>
               <div className="flex items-start">
                 <CheckCircle
-                  className="text-blue-600 mr-3 mt-1 flex-shrink-0"
+                  className="text-green-600 mr-3 mt-1 flex-shrink-0"
                   size={20}
                 />
                 <div>
@@ -66,7 +66,7 @@ export default function About() {
               </div>
               <div className="flex items-start">
                 <CheckCircle
-                  className="text-blue-600 mr-3 mt-1 flex-shrink-0"
+                  className="text-green-600 mr-3 mt-1 flex-shrink-0"
                   size={20}
                 />
                 <div>
@@ -83,7 +83,7 @@ export default function About() {
             <div className="mt-8">
               <a
                 href="#services"
-                className="inline-flex items-center bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 px-6 rounded-md transition-colors"
+                className="inline-flex items-center bg-teal-600 hover:bg-teal-400 text-white font-medium py-3 px-6 rounded-md transition-colors"
               >
                 Our Services
               </a>
