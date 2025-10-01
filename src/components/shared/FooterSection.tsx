@@ -95,10 +95,10 @@ export default function Footer() {
             © {new Date().getFullYear()} NovaLedger. All rights reserved.
           </p>
           <div className="mt-4 md:mt-0">
-            <a href="#" className="text-gray-400 text-sm hover:text-white mr-4">
+            <a href="#" className="text-gray-400 hover:text-white mr-4">
               Privacy Policy
             </a>
-            <a href="#" className="text-gray-400 text-sm hover:text-white">
+            <a href="#" className="text-gray-400 hover:text-white">
               Terms of Service
             </a>
           </div>

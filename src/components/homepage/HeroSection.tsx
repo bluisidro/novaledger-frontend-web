@@ -5,11 +5,12 @@ export default function Hero() {
     <section className="min-h-[80vh] flex items-center justify-center bg-black relative overflow-hidden">
       {/* Radial gradient background */}
       <div className="absolute inset-0 bg-radial-gradient"></div>
+
       <div className="container mx-auto px-4 text-center relative z-10">
-        <h1 className="text-5xl md:text-7xl font-bold text-blue-600 mb-6">
-          Nova<span className="text-gray-400">Ledger</span>
+        <h1 className="text-5xl md:text-7xl font-bold text-teal-500 mb-6">
+          NovaLedger
         </h1>
-        <p className="text-xl md:text-2xl text-gray-300 mb-4 max-w-2xl mx-auto">
+        <p className="text-xl md:text-2xl text-gray-500 mb-4 max-w-2xl mx-auto">
           NovaLedger's innovative technology streamlines financial operations, enhances transparency, and drives strategic growth.
         </p>
         <p className="text-lg text-gray-400 mb-12 max-w-xl mx-auto">
@@ -17,7 +18,7 @@ export default function Hero() {
         </p>
         <a
           href="#contact"
-          className="bg-green-400 hover:bg-green-700 text-white font-medium py-3 px-8 rounded-md inline-flex items-center transition-colors"
+          className="bg-teal-500 hover:bg-teal-300 text-black font-medium py-3 px-8 rounded-md inline-flex items-center transition-colors"
         >
           CONTACT US &rarr;
         </a>

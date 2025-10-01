@@ -5,34 +5,36 @@ import Link from "next/link";
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
   return (
-    <header className="shadow-md sticky top-0 z-50 text-white rounded-xl " >
-        <div className="flex items-center justify-between pl-8 bg-gradient-to-r from-green-800 to-green-400 shadow-md w-full h-20 text-black font-bold">
-            <Link href="/" className="flex justify-start mb-3 text-blue-400 text-5xl font-bold text-shadow-lg/100">
-            Nova<span className="text-gray-400">Ledger</span>
+    <header className="sticky top-0 z-50 bg-gray-100" >
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between h-10 items-center">
+        <div className="flex items-center justify-between pl-8 bg-gray-100 w-full h-10 text-black">
+            <Link href="/" className="flex justify-start mb-3 text-black text-4xl">
+           NovaLedger
             </Link>    
 
-        <button onClick={() => setIsOpen(!isOpen)} className="fixed top-4 right-4 z-50 flex flex-col space-y-1.5 p-2 focus:outline-none md:hidden">
+        <button onClick={() => setIsOpen(!isOpen)} className="fixed top-1 right-4 z-50 flex flex-col space-y-1.5 p-2 focus:outline-none md:hidden">
             <span className={`block h-0.5 w-6 bg-black transition-all ${isOpen ? "translate-y-2 rotate-45" : ""}`} />
             <span className={`block h-0.5 w-6 bg-black transition-all ${isOpen ? "opacity-0" : ""}`} />
             <span className={`block h-0.5 w-6 bg-black transition-all ${isOpen ? "-translate-y-2 -rotate-45" : ""}`} />
         </button>
+        </div>
 
-      {/* Slide-In Menu and Navigation */}
-      <div className={`fixed inset-0 z-40 text-blue-600 backdrop-blur-lg transition-transform duration-300 ease-in-out ${isOpen ? "translate-x-0" : "translate-x-full"}`}>
-        <nav className="flex h-full flex-col items-center justify-center space-y-8">
-          <a href="/" className="text-3xl font-black hover:text-gray-600">Home</a>
-          <a href="/about" className="text-3xl font-black hover:text-gray-600">About</a>
-          <a href="/contact" className="text-3xl font-black hover:text-gray-600">Contact</a>
-          <a href="/service" className="text-3xl font-black hover:text-gray-600">Service</a>
-        </nav>
-      </div>
-      <div className="hidden md:block pr-5 ">
-          <div className="flex items-center">
-            <a href="/" className="px-4 py-1 font-extrabold text-xl transition-colors hover:text-blue-200">Home</a>
-            <a href="/About" className="px-4 py-1 font-extrabold text-xl transition-colors hover:text-blue-200">About</a>
-            <a href="/Contact" className="px-4 py-1 font-extrabold text-xl transition-colors hover:text-blue-200">Contact</a>
-            <a href="/Service" className="px-4 py-1 font-extrabold text-xl transition-colors hover:text-blue-200">Service</a>
-          </div>
+        {/* Slide-In Menu and Navigation */}
+        <div className={`fixed inset-0 z-40 text-teal-600 backdrop-blur-xl transition-transform duration-300 ease-in-out ${isOpen ? "translate-x-0" : "translate-x-full"}`}>
+          <nav className="flex h-full flex-col items-center justify-center space-y-8">
+            <a href="/" className="text-3xl hover:text-gray-600">Home</a>
+            <a href="/blog" className="text-3xl hover:text-gray-600">Resources</a>
+            <a href="/faq" className="text-3xl hover:text-gray-600">FaQ</a>
+            <a href="#contact" className="text-3xl hover:text-gray-600">Services</a>
+            <a href="/faq" className="text-3xl hover:text-gray-600">Contact</a>
+          </nav>
+        </div>
+        <div className="hidden md:ml-6 md:flex md:items-center md:space-x-8 sh ">
+            <a href="/" className="text-black hover:text-gray-700 px-3 py-2 text-md">Home</a>
+            <a href="/blog" className="text-black hover:text-gray-700 px-3 py-2 text-md">Resources</a>
+            <a href="/faq" className="text-black hover:text-gray-700 px-3 py-2 text-md">FAQ</a> 
+            <a href="/faq" className="text-black hover:text-gray-700 px-3 py-2 text-md">Services</a> 
+            <a href="#contact" className="text-black hover:text-gray-700 px-3 py-2 text-md">Contact</a>
         </div>
       </div>
     </header>
