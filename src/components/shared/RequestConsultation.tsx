@@ -10,7 +10,7 @@ export default function RequestConsultation() {
     <>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-blue-600 text-white shadow-lg transition-all duration-300 hover:bg-blue-700 hover:shadow-xl cursor-pointer"
+        className="fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-gray-600 text-white shadow-lg transition-all duration-300 hover:bg-blue-700 hover:shadow-xl cursor-pointer"
         aria-label="Open support menu"
       >
         {isOpen ? (
@@ -28,7 +28,7 @@ export default function RequestConsultation() {
           ></div>
 
           <div className="fixed bottom-20 right-6 z-50 w-72 overflow-hidden rounded-xl bg-white shadow-xl">
-            <div className="bg-blue-600 p-4 text-white">
+            <div className="bg-gray-600 p-4 text-white">
               <h3 className="font-semibold">Request a Consultation?</h3>
               <p className="text-sm opacity-90">Get a Consultation now.</p>
             </div>
