@@ -7,7 +7,7 @@
   }
   .bg-radial-gradient {
     background: radial-gradient(circle at center, 
-                rgba(42, 157, 143, 0.3) 0%, 
+                rgba(10, 180, 101, 0.25) 0%, 
                 rgba(23, 70, 38, 0.2) 30%, 
                 rgba(10, 10, 10, 0.8) 70%);
   }

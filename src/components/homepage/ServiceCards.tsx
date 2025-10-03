@@ -1,5 +1,4 @@
 import React from 'react'
-import Link from 'next/link'
 export default function ServiceCards() {
   const businessServices = [
     {
@@ -120,15 +119,14 @@ export default function ServiceCards() {
             <ul className="grid grid-cols-1 md:grid-cols-2 gap-2">
               {subServices.map((subService, index) => (
                 <li key={index} className="flex items-start">
-                  ✅
+                  ✔
                   <span className="text-gray-700">{subService}</span>
                 </li>
               ))}
             </ul>
           </div>
           <div className="mt-6">
-            <Link href={"/blog"}>
-            <button className="text-gray-600 hover:text-gray-800 font-medium flex items-center transition-colors duration-200 hover:cursor-pointer">
+            <button className="text-blue-600 hover:text-blue-800 font-medium flex items-center transition-colors duration-200 hover:cursor-pointer">
               Learn More
               <svg
                 className="ml-1 w-5 h-5"
@@ -143,7 +141,6 @@ export default function ServiceCards() {
                 />
               </svg>
             </button>
-            </Link>
           </div>
         </div>
       </div>
@@ -152,7 +149,7 @@ export default function ServiceCards() {
     
   }
   return (
-    <div id="services" className="min-h-screen bg-gray-200">
+    <div id="services" className="min-h-screen bg-gradient-to-t from-gray-300 to-green-100">
       <main className="pt-8">
         <section className="py-16">
           <div className="container mx-auto px-4">
@@ -177,7 +174,7 @@ export default function ServiceCards() {
             </div>
           </div>
         </section>
-        <section className="py-16 bg-gray-200">
+        <section className="py-16 bg-blue-50">
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-bold text-gray-900 mb-3 text-center">
               Individual Services
@@ -200,7 +197,7 @@ export default function ServiceCards() {
             </div>
           </div>
         </section>
-        <section className="py-4  bg-gray-150">
+        <section className="py-4  bg-blue-50">
           <div className="container mx-auto px-4 text-center">
             <h2 className="text-3xl font-bold text-gray-900 mb-6">
               Ready to Get Started?
@@ -209,7 +206,7 @@ export default function ServiceCards() {
               Contact us today to discuss how our services can benefit your
               business or personal financial situation.
             </p>
-            <a href="services" className="bg-gray-600 hover:bg-gray-400 text-white font-medium py-3 px-8 rounded-lg transition-colors duration-300">
+            <a href="services" className="bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 px-8 rounded-lg transition-colors duration-300">
               Schedule a Consultation
             </a>
           </div>
