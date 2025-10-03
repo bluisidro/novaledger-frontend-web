@@ -4,7 +4,7 @@ import ServiceCards from "../components/homepage/ServiceCards";
 import AboutSection from "../components/homepage/AboutSection";
 import ContactSection from "../components/homepage/ContactSection";
 import FooterSection from "../components/shared/FooterSection";
-import HeaderNav from "../components/shared/Header&Nav";
+import HeaderNav from "../components/homepage/Header&Nav";
 import RequestConsultation from "../components/shared/RequestConsultation";
 
 
