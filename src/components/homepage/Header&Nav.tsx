@@ -25,7 +25,7 @@ export default function Header() {
             <a href="/" className="text-3xl hover:text-gray-600">Home</a>
             <a href="/blog" className="text-3xl hover:text-gray-600">Resources</a>
             <a href="/faq" className="text-3xl hover:text-gray-600">FaQ</a>
-            <a href="#contact" className="text-3xl hover:text-gray-600">Services</a>
+            <a href="/services" className="text-3xl hover:text-gray-600">Services</a>
             <a href="/faq" className="text-3xl hover:text-gray-600">Contact</a>
           </nav>
         </div>
@@ -33,7 +33,7 @@ export default function Header() {
             <a href="/" className="text-black hover:text-gray-700 px-3 py-2 text-md">Home</a>
             <a href="/blog" className="text-black hover:text-gray-700 px-3 py-2 text-md">Resources</a>
             <a href="/faq" className="text-black hover:text-gray-700 px-3 py-2 text-md">FAQ</a> 
-            <a href="/faq" className="text-black hover:text-gray-700 px-3 py-2 text-md">Services</a> 
+            <a href="/services" className="text-black hover:text-gray-700 px-3 py-2 text-md">Services</a> 
             <a href="#contact" className="text-black hover:text-gray-700 px-3 py-2 text-md">Contact</a>
         </div>
       </div>
