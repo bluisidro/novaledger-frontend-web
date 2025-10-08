@@ -5,7 +5,7 @@ export default function ServiceCards() {
     {
       title: 'Tax Services for Businesses',
       description:
-        'Our comprehensive business tax services help you navigate complex tax regulations while maximizing deductions and minimizing liabilities. We work with businesses of all sizes, from startups to established corporations, providing customized solutions that align with your specific industry requirements and business goals.',
+        'Our comprehensive business tax services expertly help you navigate complex tax regulations while strategically maximizing deductions and minimizing liabilities. We work with businesses of all sizes, from startups to established corporations, providing customized solutions that consistently align with your specific industry requirements and business goals.',
       icon: 'https://cdn-icons-png.flaticon.com/512/4365/4365206.png',
       subServices: [
         'Business Tax Return Preparation',
@@ -18,14 +18,14 @@ export default function ServiceCards() {
     {
       title: 'Bookkeeping & Accounting',
       description:
-        'Stay focused on running your business while we handle your financial records. Our bookkeeping and accounting services provide accurate, timely financial information that helps you make informed business decisions. We use modern accounting software and proven methodologies to ensure your books remain organized and compliant.',
+        'Stay focused on running your business while we expertly handle your financial records. Our bookkeeping and accounting services provide accurate, timely financial information that helps you make informed business decisions. We use modern accounting software and proven methodologies to ensure your books remain organized and compliant.',
       icon: 'https://cdn-icons-png.flaticon.com/512/6341/6341836.png',
       subServices: [
-        'Monthly Financial Statement Preparation',
-        'Accounts Payable & Receivable Management',
-        'Payroll Processing & Reporting',
-        'Bank & Credit Card Reconciliations',
-        'Chart of Accounts Setup & Maintenance',
+        'Financial Statement Preparation',
+        'Accounts Management',
+        'Accounts Setup & Maintenance',
+        'Payroll Processing',
+        'Bank Reconciliations',
       ],
     },
     {
@@ -34,9 +34,9 @@ export default function ServiceCards() {
         'Our advisory services go beyond traditional accounting to help you optimize business performance and achieve strategic goals. We analyze your financial data to identify trends, opportunities, and potential issues, providing actionable insights that drive business growth and improve operational efficiency.',
       icon: 'https://cdn-icons-png.flaticon.com/512/4496/4496632.png',
       subServices: [
-        'Cash Flow Management',
         'Budgeting & Forecasting',
         'Business Performance Analysis',
+        'Cash Flow Management',
         'Strategic Planning',
         'CFO Advisory Services',
       ],
@@ -62,7 +62,7 @@ export default function ServiceCards() {
         "Our personal tax services help individuals navigate the complexities of tax filing while maximizing refunds and minimizing liabilities. We stay current with changing tax laws to ensure you receive every deduction and credit you're entitled to, while providing personalized guidance for your unique financial situation.",
       icon: 'https://cdn-icons-png.flaticon.com/512/2942/2942499.png',
       subServices: [
-        'Individual Tax Return Preparation',
+        'Tax Return Preparation',
         'Tax Planning & Strategy',
         'Retirement Tax Planning',
         'Investment Tax Optimization',
@@ -76,23 +76,23 @@ export default function ServiceCards() {
       icon: 'https://cdn-icons-png.flaticon.com/512/3115/3115464.png',
       subServices: [
         'Retirement Planning',
-        'Investment Analysis & Recommendations',
+        'Investment Analysis',
         'College Funding Strategies',
         'Debt Management',
-        'Estate Planning Coordination',
+        'Estate Planning',
       ],
     },
     {
       title: 'Audit Support & Representation',
       description:
-        'Face IRS audits with confidence using our professional representation services. Our experienced tax professionals will guide you through the entire audit process, from initial notice to resolution, ensuring your rights are protected while working to achieve the most favorable outcome possible.',
+        'Face IRS audits with confidence using our professional representation services. Our trusted and highly skilled experienced tax professionals will guide you through the entire audit process, from initial notice to resolution, always ensuring your rights are protected while working to achieve the most favorable outcome possible.',
       icon: 'https://cdn-icons-png.flaticon.com/512/2534/2534203.png',
       subServices: [
-        'IRS Audit Representation',
+        'IRS Audit Support',
         'Tax Notice Assistance',
         'Penalty Abatement',
-        'Installment Agreement Negotiation',
-        'Offer in Compromise Support',
+        'Installment Agreement Plan',
+        'Compromise Offer Assistance',
       ],
     },
   ]
@@ -106,47 +106,47 @@ export default function ServiceCards() {
   }
   const ServiceCategory = ({ title, description, icon, subServices }: ServiceCategoryProps) => {
     return (
-      <div className="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
-        <div className="p-8">
-          <div className="flex items-center mb-4">
-            <img src={icon} alt={title} className="w-12 h-12 mr-4" />
-            <h3 className="text-2xl font-semibold text-gray-900">{title}</h3>
-          </div>
-          <p className="text-gray-600 mb-6">{description}</p>
-          <div>
-            <h4 className="font-semibold text-gray-800 mb-3">
-              Services Include:
-            </h4>
-            <ul className="grid grid-cols-1 md:grid-cols-2 gap-2">
-              {subServices.map((subService, index) => (
-                <li key={index} className="flex items-start">
-                  ✅
-                  <span className="text-gray-700">{subService}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div className="mt-6">
-            <Link href={"/blog"}>
-            <button className="text-gray-600 hover:text-gray-800 font-medium flex items-center transition-colors duration-200 hover:cursor-pointer">
-              Learn More
-              <svg
-                className="ml-1 w-5 h-5"
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 20 20"
-                fill="currentColor"
-              >
-                <path
-                  fillRule="evenodd"
-                  d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z"
-                  clipRule="evenodd"
-                />
-              </svg>
-            </button>
-            </Link>
-          </div>
-        </div>
-      </div>
+      <div className="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300 relative">
+  <div className="p-8 pb-20">
+    <div className="flex items-center mb-4">
+      <img src={icon} alt={title} className="w-12 h-12 mr-4" />
+      <h3 className="text-1xl font-semibold text-gray-900">{title}</h3>
+    </div>
+    <p className="text-gray-600 mb-6">{description}</p>
+    <div>
+      <h4 className="font-semibold text-gray-800 mb-3">
+        Services Include:
+      </h4>
+      <ul className="grid grid-cols-1 md:grid-cols-2 gap-2">
+        {subServices.map((subService, index) => (
+          <li key={index} className="flex items-start">
+            ✅
+            <span className="text-gray-700">{subService}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+    <div className="absolute bottom-3 right-4 -translate-x-3" style={{ transform: 'translateY(-5px)' }}>
+      <Link href="/blog">
+        <button className="text-gray-600 hover:text-blue-800 font-medium flex items-center transition-colors duration-200 hover:cursor-pointer">
+          Learn More
+          <svg
+            className="ml-1 w-5 h-5"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 20 20"
+            fill="currentColor"
+          >
+            <path
+              fillRule="evenodd"
+              d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z"
+              clipRule="evenodd"
+            />
+          </svg>
+        </button>
+      </Link>
+    </div>
+  </div>
+</div>
       
     )
     
@@ -187,7 +187,7 @@ export default function ServiceCards() {
               families, designed to optimize your personal finances and secure
               your financial future.
             </p>
-            <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+            <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3 " >
               {individualServices.map((service) => (
                 <ServiceCategory
                   key={service.title}

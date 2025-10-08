@@ -5,12 +5,12 @@ import Link from "next/link";
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
   return (
-    <header className="sticky top-0 z-50 bg-gray-100" >
+    <header className="sticky top-0 z-50 bg-gray-100 shadow-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between h-10 items-center">
         <div className="flex items-center justify-between pl-8 bg-gray-100 w-full h-10 text-black">
-            <Link href="/" className="flex justify-start mb-3 text-black text-4xl">
-           NovaLedger
-            </Link>    
+            <Link  href="/" className="flex items-center justify-start font-['sans-serif'] font-medium text-2xl tracking-tight hover:text-blue-900 transition-colors duration-200">
+              NovaLedger
+            </Link>  
 
         <button onClick={() => setIsOpen(!isOpen)} className="fixed top-1 right-4 z-50 flex flex-col space-y-1.5 p-2 focus:outline-none md:hidden">
             <span className={`block h-0.5 w-6 bg-black transition-all ${isOpen ? "translate-y-2 rotate-45" : ""}`} />
@@ -29,12 +29,12 @@ export default function Header() {
             <a href="/faq" className="text-3xl hover:text-gray-600">Contact</a>
           </nav>
         </div>
-        <div className="hidden md:ml-6 md:flex md:items-center md:space-x-8 sh ">
-            <a href="/" className="text-black hover:text-gray-700 px-3 py-2 text-md">Home</a>
-            <a href="/blog" className="text-black hover:text-gray-700 px-3 py-2 text-md">Resources</a>
-            <a href="/faq" className="text-black hover:text-gray-700 px-3 py-2 text-md">FAQ</a> 
-            <a href="/services" className="text-black hover:text-gray-700 px-3 py-2 text-md">Services</a> 
-            <a href="#contact" className="text-black hover:text-gray-700 px-3 py-2 text-md">Contact</a>
+        <div className="hidden md:ml-6 md:flex md:items-center md:space-x-8 ">
+            <a href="/" className="text-black font-['inter'] text-md hover:text-gray-700 px-3 py-2 text-md">Home</a>
+            <a href="/blog" className="text-black font-['inter'] text-md hover:text-gray-700 px-3 py-2 text-md">Resources</a>
+            <a href="/faq" className="text-black font-['inter'] text-md hover:text-gray-700 px-3 py-2 text-md">FAQ</a> 
+            <a href="/services" className="text-black font-['inter'] text-md hover:text-gray-700 px-3 py-2 text-md">Services</a> 
+            <a href="#contact" className="text-black font-['inter'] text-md hover:text-gray-700 px-3 py-2 text-md">Contact</a>
         </div>
       </div>
     </header>
