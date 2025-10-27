@@ -11,7 +11,7 @@ import RequestConsultation from "../components/shared/RequestConsultation";
 
 export default function Home() {
   return (
-     <main className="bg-gray-100 dark:bg-gray-900">
+     <main className="bg-gray-200">
       <RequestConsultation />
       <HeaderNav/>
       <HeroSection/>

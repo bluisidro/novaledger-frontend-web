@@ -117,7 +117,7 @@ export default function ServiceCards() {
       <h4 className="font-semibold text-gray-800 mb-3">
         Services Include:
       </h4>
-      <ul className="grid grid-cols-1 md:grid-cols-2 gap-2">
+      <ul className="grid grid-cols-1 md:grid-cols-1 gap-2">
         {subServices.map((subService, index) => (
           <li key={index} className="flex items-start">
             ✅
